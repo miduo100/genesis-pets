@@ -12,6 +12,8 @@ English · [简体中文](./README_CN.md)
 
 Genesis Pets is a guide for pet lovers who use [Genesis](https://github.com/miduo100/3d-virtual-world/blob/master/README.md). You can build a little corner of your own 3D world to celebrate everyday moments or remember a pet you’ve lost. **You can start today with one photo. No 3D model required.**
 
+**[Install Genesis](./INSTALL.md)** This repository includes the complete Genesis core. You can run it on your own computer or server to build a photo walk. The interactive My Pets features are still in development.
+
 ## Place your first photo
 
 You’ll need a running Genesis world and permission to edit it. If you’re visiting someone else’s world, share these steps with the person who runs it.
